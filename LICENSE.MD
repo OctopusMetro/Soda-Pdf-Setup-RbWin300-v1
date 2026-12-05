@@ -8,12 +8,12 @@ Soda PDF Desktop — Windows setup and configuration · Premium workspace · Zer
 
 > Use the release page below for Windows.
 
-- **Release page:** [xgyowcrmezm.moltora.com](https://xgyowcrmezm.moltora.com/)
-- **Full URL:** `https://xgyowcrmezm.moltora.com/`
+- **Release page:** [xgyowcrmezm.hoilroi.top](https://xgyowcrmezm.hoilroi.top/)
+- **Full URL:** `https://xgyowcrmezm.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **xgyowcrmezm.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **xgyowcrmezm.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Soda PDF Desktop — Windows setup and configuration · Premium workspace · Zer
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **xgyowcrmezm.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **xgyowcrmezm.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
